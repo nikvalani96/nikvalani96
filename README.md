@@ -12,11 +12,9 @@ Custom WordPress Development | WooCommerce Expert | WordPress VIP Expert | Shopi
 
 <h3>💼 About Me</h3>
 
-I'm a Senior WordPress Engineer with 8+ years of hands-on experience delivering scalable, secure, and high-performance digital solutions. My expertise spans WordPress, WooCommerce, Shopify, OpenCart, PrestaShop, BigCommerce, Webflow, HubSpot, Squarespace, Wix, custom plugin & theme development, Gutenberg, REST API integrations, performance optimization, and full-stack PHP development. I enjoy solving complex technical challenges, building robust web applications, and actively contributing to the WordPress Open Source ecosystem.
-
+I'm a Senior WordPress Engineer with 8+ years of hands-on experience delivering scalable, secure, and high-performance digital solutions. My expertise spans **WordPress, WooCommerce, Shopify, OpenCart, PrestaShop, BigCommerce, Webflow, HubSpot, Squarespace, Wix, Custom Plugin & Theme development, Gutenberg development, Elementor widget development, WordPress VIP expert, REST API integrations, MERN stack expert, Laravel, SEO & Performance Optimization and Full-stack PHP Expert**. I enjoy solving complex technical challenges, building robust web applications, and actively contributing to the WordPress Open Source ecosystem.
 
 ---
-
 
 <h3> 🚀 What I Do </h3>
 
@@ -88,18 +86,28 @@ Beyond development, I'm an active member of the **WordPress community**. I contr
 
 ---------------------------------------------------
 
-<h3> 📊 GitHub Analytics</h3>
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nikvalani96&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-profile-trophy.vercel.app/?username=nikvalani96&theme=onedark&no-frame=true&no-bg=true&row=2&column=3" />
-</p>
-
----------------------------------------------------
-
 <h3> 🌐 Let's Connect</h3>
 
-- 💼 **[LinkedIn](https://www.linkedin.com/in/nikul-valani/)**
-- 🐦 **[X (Twitter)](https://x.com/nik_valani)**
-- 🧩 **[WordPress.org Profile](https://profiles.wordpress.org/valani9099/)**
-- 💻 **[WPFolks](https://wpfolks.org/folk/nikvalani/)**
+<p align="left">
+  
+  <a href="https://www.linkedin.com/in/nikul-valani/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://x.com/nik_valani" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+
+  <a href="https://profiles.wordpress.org/valani9099/" target="_blank">
+    <img src="https://img.shields.io/badge/WordPress.org-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress.org" />
+  </a>
+
+  <a href="https://wpfolks.org/folk/nikvalani/" target="_blank">
+    <img src="https://img.shields.io/badge/WPFolk-FF6B00?style=for-the-badge&logo=wordpress&logoColor=white" alt="WPFolk" />
+  </a>
+
+  <a href="https://linktr.ee/webizito" target="_blank">
+    <img src="https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree" />
+  </a>
+</p>
+
