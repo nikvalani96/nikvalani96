@@ -16,7 +16,7 @@ I'm a Senior WordPress Engineer with 8+ years of hands-on experience delivering 
 
 ---
 
-<h3> 🚀 What I Do </h3>
+<h3>🚀 What I Do</h3>
 
 - Custom WordPress Development
 - Custom Plugin & Theme Development
@@ -71,7 +71,7 @@ Beyond development, I'm an active member of the **WordPress community**. I contr
 
 ---------------------------------------------------
 
-<h3> 🏆 Highlights</h3>
+<h3>🏆 Highlights</h3>
 
 - 🏅 WordPress Core & Open Source Contributor
 - 🏅 8+ Years of Professional Experience
@@ -86,13 +86,13 @@ Beyond development, I'm an active member of the **WordPress community**. I contr
 
 ---------------------------------------------------
 
-<h3> 🌐 Let's Connect</h3>
+<h3>🌐 Let's Connect</h3>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikul-valani/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nik_valani)
 [![WordPress](https://img.shields.io/badge/WordPress.org-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/valani9099/)
 [![WPFolk](https://img.shields.io/badge/WPFolk-FF6B00?style=for-the-badge&logo=wordpress&logoColor=white)](https://wpfolks.org/folk/nikvalani/)
 [![Linktree](https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/webizito)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE)
-[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/YOUR_HANDLE.bsky.social)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/nikvalani)
+[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/nikvalani.bsky.social)
 
