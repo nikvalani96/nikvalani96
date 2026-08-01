@@ -96,4 +96,5 @@ Beyond development, I'm an active member of the **WordPress community**. I contr
 [![WordCamp Volunteer](https://img.shields.io/badge/WordCamp-Volunteer-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://surat.wordcamp.org/2025/volunteers/)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/nikvalani)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/nikvalani.bsky.social)
+[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/nikvalani96)
 
