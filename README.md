@@ -66,6 +66,7 @@ Beyond development, I'm an active member of the **WordPress community**. I contr
 - ✅ WordPress Accessibility Day 2025 — Attendee
 - ✅ WordCamp Surat 2025 — Volunteer
 - ✅ WordCamp Asia 2026 — Attendee
+- ✅ WordCamp US 2026 — Volunteer
 
 📖 I'm passionate about continuous learning, contributing to open source, and helping make WordPress better for everyone.
 
