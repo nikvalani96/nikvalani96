@@ -51,7 +51,7 @@ I'm a Senior WordPress Engineer with 8+ years of hands-on experience delivering 
 
 ---------------------------------------------------
 
-<h3> 🌟 My WordPress Journey & Community Contributions</h3>
+<h3>🌟 My WordPress Journey & Community Contributions</h3>
 
 My WordPress journey began over **8 years ago**, driven by curiosity, a passion for open source, and a desire to build impactful digital experiences.
 
@@ -77,14 +77,14 @@ Beyond development, I'm an active member of the **WordPress community**. I contr
 - 🏅 8+ Years of Professional Experience
 - 🏅 Active WordCamp Attendee & Volunteer
 
-<h4> 📦 Published on WordPress.org</h4>
+<h4>📦 Published on WordPress.org</h4>
 
 | Project | Description |
 |---------|-------------|
 | 🔌 **WP Online Active Users** | Real-time online user tracking plugin for WordPress.<br>🔗 https://wordpress.org/plugins/online-active-users/ |
 | 🎨 **BizLine Blog** | Lightweight, responsive, Gutenberg-compatible WordPress theme.<br>🔗 https://wordpress.org/themes/bizline-blog/ |
 
----------------------------------------------------
+--------------------------------------------------
 
 <h3>🌐 Let's Connect</h3>
 
@@ -97,4 +97,3 @@ Beyond development, I'm an active member of the **WordPress community**. I contr
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/nikvalani)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/nikvalani.bsky.social)
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/nikvalani96)
-
