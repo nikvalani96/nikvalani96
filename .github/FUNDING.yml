@@ -1,3 +1,5 @@
-# These are supported funding model platforms
+# These are supported funding model platform
 
-custom: ["https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=APRNBJUZHRP7G", "https://webizito.com/"]
+
+custom: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=APRNBJUZHRP7G # Replace with a single custom sponsorship URL
+
